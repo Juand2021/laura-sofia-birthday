@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fde2f3"/>
+      <stop offset="100%" style="stop-color:#f8c8e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <text x="200" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#b85c84">=�</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#9a4a6e">Tu foto aqu�</text>
+</svg>

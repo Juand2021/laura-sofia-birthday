@@ -1,0 +1,51 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --pink-bg: #fde2f3;
+  --pink-bg-deep: #f8c8e0;
+  --pink-accent: #b85c84;
+  --pink-accent-dark: #9a4a6e;
+  --pink-light: #fff0f7;
+  --white: #ffffff;
+  --shadow: rgba(154, 74, 110, 0.25);
+  --font-pixel: 'Press Start 2P', cursive;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-pixel);
+  background: var(--pink-bg);
+  color: var(--pink-accent);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  touch-action: manipulation;
+}
+
+#root {
+  height: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+code {
+  font-size: 0.55rem;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
